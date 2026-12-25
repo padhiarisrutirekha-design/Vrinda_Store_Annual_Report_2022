@@ -49,4 +49,4 @@ Project Files
 Conclusion
 This project helped me develop practical skills in Microsoft Excel, data analysis, dashboard creation and business reporting. It demonstrates how raw sales data can be transformed into meaningful business insights.
 
-Skills: Microsoft Excel | SQL | Power BI
+Skills: Microsoft Excel
