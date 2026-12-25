@@ -40,8 +40,8 @@ Key Learnings
 - Presenting business insights through data visualization.
 
 Dashboard Preview
+"C:\Users\padhi\OneDrive\Pictures\Screenshots\Screenshot 2026-12-25 214541.png"
 
-![Vrinda Store Dashboard](dashboard.png)
 
 Project Files
 - `Vrinda_Store_Analysis.xlsx` – Excel workbook containing the dashboard.
