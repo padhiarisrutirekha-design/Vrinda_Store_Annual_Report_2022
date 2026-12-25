@@ -40,8 +40,7 @@ Key Learnings
 - Presenting business insights through data visualization.
 
 Dashboard Preview
-"C:\Users\padhi\OneDrive\Pictures\Screenshots\Screenshot 2026-12-25 214541.png"
-
+![Vrinda Store Dashboard](dashboard.png)
 
 Project Files
 - `Vrinda_Store_Analysis.xlsx` – Excel workbook containing the dashboard.
@@ -50,4 +49,4 @@ Project Files
 Conclusion
 This project helped me develop practical skills in Microsoft Excel, data analysis, dashboard creation and business reporting. It demonstrates how raw sales data can be transformed into meaningful business insights.
 
-Skills: Microsoft Excel
+Skills: Microsoft Excel | SQL | Power BI
